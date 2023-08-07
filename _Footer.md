@@ -1,1 +1,1 @@
-custom footer [Home](Home)
+zurück nach [Home](Home)
